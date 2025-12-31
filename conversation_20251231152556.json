@@ -1,0 +1,15 @@
+{
+  "Conversation 31-12-2025 15h20": {
+    "timestamp": "2025-12-31T15:22:06.648590",
+    "messages": [
+      {
+        "role": "Client",
+        "text": "bonjour"
+      },
+      {
+        "role": "Bot",
+        "text": "bonjour, comment puis-je vous aider?"
+      }
+    ]
+  }
+}
